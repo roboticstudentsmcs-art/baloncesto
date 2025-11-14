@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zona de Baloncesto</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #ff8800;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        nav {
+            background-color: #333;
+            padding: 10px;
+        }
+        nav a {
+            color: white;
+            margin: 10px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        .content {
+            padding: 20px;
+        }
+        .card {
+            background:white;
+            border-radius: 5px;
+            padding: 20px;
+            margin: 15px 0;
+            box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+        }
+        img {
+            width: 100%;
+            border-radius: 8px;
+            margin-top: 10px;
+        }
+        footer {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>🏀 Zona de Baloncesto</h1>
+    <p>Todo sobre el deporte de la canasta</p>
+</header>
+
+<nav>
+    <a href="#">Inicio</a>
+    <a href="#">Historia</a>
+    <a href="#">Jugadores famosos</a>
+    <a href="#">Equipos destacados</a>
+</nav>
+
+<div class="content">
+    
+    <div class="card">
+        <h2>¿Qué es el baloncesto?</h2>
+        <p>El baloncesto es un deporte que se juega entre dos equipos de cinco jugadores. El objetivo es encestar el balón en la canasta del equipo contrario para conseguir puntos.</p>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/7/7a/Basketball.png" alt="Balón de baloncesto">
+    </div>
+
+    <div class="card">
+        <h2>Reglas básicas</h2>
+        <ul>
+            <li>Se juega con 5 jugadores por equipo en la cancha.</li>
+            <li>El balón debe botarse mientras se avanza.</li>
+            <li>Un tiro dentro del área vale 2 puntos y desde la línea de tres puntos vale 3.</li>
+            <li>El equipo con más puntos al terminar el partido gana.</li>
+        </ul>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Basketball_court_metric.svg/640px-Basketball_court_metric.svg.png" alt="Cancha de baloncesto">
+    </div>
+
+    <div class="card">
+        <h2>Jugadores legendarios</h2>
+        <p>Algunos de los mejores jugadores de la historia son:</p>
+        <ul>
+            <li>Michael Jordan</li>
+            <li>LeBron James</li>
+            <li>Kobe Bryant</li>
+            <li>Stephen Curry</li>
+        </ul>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/e/e2/Michael_Jordan_in_2014.jpg" alt="Michael Jordan">
+    </div>
+</div>
+
+<footer>
+    &copy; 2025 Zona de Baloncesto - Todos los derechos reservados
+</footer>
+
+</body>
+</html>
